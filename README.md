@@ -19,10 +19,10 @@
 
 <!--status_languages-->
   <a href="https://github.com/Empty138">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Empty138&show_icons=true&theme=tokyonight&include_all_commits=true&cache_seconds=86400" alt="GitHub stats" />
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Empty138&theme=tokyonight" alt="GitHub stats" />
   </a>
   <a href="https://github.com/Empty138">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Empty138&layout=compact&langs_count=7&theme=tokyonight&cache_seconds=86400" alt="Top languages" />
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Empty138&theme=tokyonight" alt="Top languages" />
   </a>
 
 <!--badges_languages-->
